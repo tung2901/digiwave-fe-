@@ -1,0 +1,178 @@
+{
+  "headers": [
+    {
+      "label": "Mã",
+      "name": "code",
+      "type": "text"
+    },
+    {
+      "label": "Đơn vị/Phòng ban",
+      "name": "name",
+      "type": "text",
+      "width": "200px"
+    },
+    {
+      "label": "Mô tả",
+      "name": "description",
+      "type": "text"
+    },
+    {
+      "label": "Ngày tạo",
+      "name": "date",
+      "type": "text",
+      "width": "180px"
+    },
+    {
+      "label": "Trạng thái",
+      "name": "status",
+      "type": "text"
+    }
+  ],
+
+  "data": [
+    {
+      "number": 1,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Kích hoạt"
+    },
+    {
+      "number": 2,
+      "code": "CV00002",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Không sử dụng"
+    },
+    {
+      "number": 3,
+      "code": "CV00003",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Kích hoạt"
+    },
+    {
+      "number": 4,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Kích hoạt"
+    },
+    {
+      "number": 5,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Kích hoạt"
+    },
+    {
+      "number": 6,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Kích hoạt"
+    },
+    {
+      "number": 7,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Kích hoạt"
+    },
+    {
+      "number": 8,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Kích hoạt"
+    },
+    {
+      "number": 9,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Không sử dụng"
+    },
+    {
+      "number": 10,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Không sử dụng"
+    },
+    {
+      "number": 11,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Không sử dụng"
+    },
+    {
+      "number": 12,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Không sử dụng"
+    },
+    {
+      "number": 13,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Không sử dụng"
+    },
+    {
+      "number": 14,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Không sử dụng"
+    },
+    {
+      "number": 15,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Không sử dụng"
+    },
+    {
+      "number": 16,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Kích hoạt"
+    },
+    {
+      "number": 17,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Kích hoạt"
+    },
+    {
+      "number": 18,
+      "code": "CV00001",
+      "name": "Cán bộ thu thập",
+      "description": "Lorem ipsum dolor sit amet consectetur. Facilisi aliquam dolor ipsum ac. Feugiat sapien auctor mattis dignissim. Imperdiet eget sit ultricies ac tempus dignissim tellus dignissim. Tristique vitae mus turpis platea aliquam vitae.",
+      "date": "13/02/2019 15:24:50",
+      "status": "Kích hoạt"
+    }
+  ]
+}

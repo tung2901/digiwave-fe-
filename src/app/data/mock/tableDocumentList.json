@@ -1,0 +1,202 @@
+{
+  "headers": [
+    {
+      "label": "Tên file",
+      "name": "name",
+      "type": "text",
+      "width": "200px"
+    },
+    {
+      "label": "Bìa",
+      "name": "title",
+      "type": "text"
+    },
+
+    {
+      "label": "Trạng thái",
+      "name": "status",
+      "type": "text"
+    },
+    {
+      "label": "Kích thước",
+      "name": "size",
+      "type": "text"
+    },
+    {
+      "label": "Vị trí",
+      "name": "position",
+      "type": "text"
+    },
+    {
+      "label": "Ngày tạo",
+      "name": "date",
+      "type": "text",
+      "width": "180px"
+    }
+  ],
+
+  "data": [
+    {
+      "number": 1,
+      "name": "001.pdf",
+      "position": "Thư mục 1 / Docs ... / 001.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "Bìa",
+      "status": "Hoàn thành"
+    },
+    {
+      "number": 2,
+      "name": "002.pdf",
+      "position": "Thư mục 1 / Docs ... / 001.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "Bìa",
+      "status": "Đang scan"
+    },
+    {
+      "number": 3,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "",
+      "status": "Hoàn thành"
+    },
+    {
+      "number": 4,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "Bìa",
+      "status": "Hoàn thành"
+    },
+    {
+      "number": 5,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "",
+      "status": "Hoàn thành"
+    },
+    {
+      "number": 6,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "Bìa",
+      "status": "Hoàn thành"
+    },
+    {
+      "number": 7,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "",
+      "status": "Hoàn thành"
+    },
+    {
+      "number": 8,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "",
+      "status": "Hoàn thành"
+    },
+    {
+      "number": 9,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "",
+      "status": "Đang scan"
+    },
+    {
+      "number": 10,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "Bìa",
+      "status": "Đang scan"
+    },
+    {
+      "number": 11,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "Bìa",
+      "status": "Đang scan"
+    },
+    {
+      "number": 12,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "Bìa",
+      "status": "Đang scan"
+    },
+    {
+      "number": 13,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "Bìa",
+      "status": "Đang scan"
+    },
+    {
+      "number": 14,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "Bìa",
+      "status": "Đang scan"
+    },
+    {
+      "number": 15,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "Bìa",
+      "status": "Đang scan"
+    },
+    {
+      "number": 16,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "Bìa",
+      "status": "Hoàn thành"
+    },
+    {
+      "number": 17,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "Bìa",
+      "status": "Hoàn thành"
+    },
+    {
+      "number": 18,
+      "name": "002.pdf",
+      "position": "Thư mục 2 / Docs 1.../ 002.pdf",
+      "date": "13/02/2019 15:24:50",
+      "size": "345.87 KB",
+      "title": "Bìa",
+      "status": "Hoàn thành"
+    }
+  ]
+}

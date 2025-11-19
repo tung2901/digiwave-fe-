@@ -1,0 +1,129 @@
+[
+  {
+    "title": "Dashboard",
+    "submenu": [
+      { "title": "Overview", "path": "/overview" },
+      { "title": "Start", "path": "/start" }
+    ]
+  },
+  {
+    "title": "Thu thập hồ sơ",
+    "submenu": [
+      { "title": "Đơn vị / Phòng ban", "path": "/department" },
+      { "title": "Chức vụ", "path": "/position" },
+      { "title": "Cấp địa bàn", "path": "/area-level" },
+      { "title": "Giới tính", "path": "/gender" },
+      { "title": "Loại bản", "path": "/copy-type" },
+      { "title": "Vật mang tin", "path": "/data-carrier" },
+      { "title": "Ngôn ngữ", "path": "/language" },
+      { "title": "Giá trị đặc biệt", "path": "/special-value" },
+      { "title": "Loại băng đĩa", "path": "/tape-type" },
+      { "title": "Loại ghi âm", "path": "/record-type" }
+    ]
+  },
+  {
+    "title": "Kho vật lý",
+    "submenu": [
+      { "title": "Đơn vị / Phòng ban", "path": "/department" },
+      { "title": "Chức vụ", "path": "/position" },
+      { "title": "Cấp địa bàn", "path": "/area-level" },
+      { "title": "Giới tính", "path": "/gender" },
+      { "title": "Loại bản", "path": "/copy-type" },
+      { "title": "Vật mang tin", "path": "/data-carrier" },
+      { "title": "Ngôn ngữ", "path": "/language" },
+      { "title": "Giá trị đặc biệt", "path": "/special-value" },
+      { "title": "Loại băng đĩa", "path": "/tape-type" },
+      { "title": "Loại ghi âm", "path": "/record-type" }
+    ]
+  },
+  {
+    "title": "Kho dữ liệu số",
+    "submenu": [
+      { "title": "Đơn vị / Phòng ban", "path": "/department" },
+      { "title": "Chức vụ", "path": "/position" },
+      { "title": "Cấp địa bàn", "path": "/area-level" },
+      { "title": "Giới tính", "path": "/gender" },
+      { "title": "Loại bản", "path": "/copy-type" },
+      { "title": "Vật mang tin", "path": "/data-carrier" },
+      { "title": "Ngôn ngữ", "path": "/language" },
+      { "title": "Giá trị đặc biệt", "path": "/special-value" },
+      { "title": "Loại băng đĩa", "path": "/tape-type" },
+      { "title": "Loại ghi âm", "path": "/record-type" }
+    ]
+  },
+  {
+    "title": "Tra cứu hồ sơ văn bản",
+    "submenu": [
+      { "title": "Đơn vị / Phòng ban", "path": "/department" },
+      { "title": "Chức vụ", "path": "/position" },
+      { "title": "Cấp địa bàn", "path": "/area-level" },
+      { "title": "Giới tính", "path": "/gender" },
+      { "title": "Loại bản", "path": "/copy-type" },
+      { "title": "Vật mang tin", "path": "/data-carrier" },
+      { "title": "Ngôn ngữ", "path": "/language" },
+      { "title": "Giá trị đặc biệt", "path": "/special-value" },
+      { "title": "Loại băng đĩa", "path": "/tape-type" },
+      { "title": "Loại ghi âm", "path": "/record-type" }
+    ]
+  },
+  {
+    "title": "Khai thác sử dụng",
+    "submenu": [
+      { "title": "Đơn vị / Phòng ban", "path": "/department" },
+      { "title": "Chức vụ", "path": "/position" },
+      { "title": "Cấp địa bàn", "path": "/area-level" },
+      { "title": "Giới tính", "path": "/gender" },
+      { "title": "Loại bản", "path": "/copy-type" },
+      { "title": "Vật mang tin", "path": "/data-carrier" },
+      { "title": "Ngôn ngữ", "path": "/language" },
+      { "title": "Giá trị đặc biệt", "path": "/special-value" },
+      { "title": "Loại băng đĩa", "path": "/tape-type" },
+      { "title": "Loại ghi âm", "path": "/record-type" }
+    ]
+  },
+  {
+    "title": "Báo cáo thống kê",
+    "submenu": [
+      { "title": "Đơn vị / Phòng ban", "path": "/department" },
+      { "title": "Chức vụ", "path": "/position" },
+      { "title": "Cấp địa bàn", "path": "/area-level" },
+      { "title": "Giới tính", "path": "/gender" },
+      { "title": "Loại bản", "path": "/copy-type" },
+      { "title": "Vật mang tin", "path": "/data-carrier" },
+      { "title": "Ngôn ngữ", "path": "/language" },
+      { "title": "Giá trị đặc biệt", "path": "/special-value" },
+      { "title": "Loại băng đĩa", "path": "/tape-type" },
+      { "title": "Loại ghi âm", "path": "/record-type" }
+    ]
+  },
+  {
+    "title": "Quản trị hệ thống",
+    "submenu": [
+      { "title": "Đơn vị / Phòng ban", "path": "/department" },
+      { "title": "Chức vụ", "path": "/position" },
+      { "title": "Cấp địa bàn", "path": "/area-level" },
+      { "title": "Giới tính", "path": "/gender" },
+      { "title": "Loại bản", "path": "/copy-type" },
+      { "title": "Vật mang tin", "path": "/data-carrier" },
+      { "title": "Ngôn ngữ", "path": "/language" },
+      { "title": "Giá trị đặc biệt", "path": "/special-value" },
+      { "title": "Loại băng đĩa", "path": "/tape-type" },
+      { "title": "Loại ghi âm", "path": "/record-type" }
+    ]
+  },
+  {
+    "title": "Quản lý danh mục",
+    "submenu": [
+      { "title": "Đơn vị / Phòng ban", "path": "/department" },
+      { "title": "Chức vụ", "path": "/position" },
+      { "title": "Cấp địa bàn", "path": "/area-level" },
+      { "title": "Giới tính", "path": "/gender" },
+      { "title": "Loại bản", "path": "/copy-type" },
+      { "title": "Vật mang tin", "path": "/data-carrier" },
+      { "title": "Ngôn ngữ", "path": "/language" },
+      { "title": "Giá trị đặc biệt", "path": "/special-value" },
+      { "title": "Loại băng đĩa", "path": "/tape-type" },
+      { "title": "Loại ghi âm", "path": "/record-type" }
+    ]
+  }
+]

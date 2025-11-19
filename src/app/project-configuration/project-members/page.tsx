@@ -1,0 +1,115 @@
+'use client'
+
+import MenuLayout from '@/components/layout/MenuLayout'
+import { PageContent } from '@/components/layout/PageContent'
+import React from 'react'
+import { LottieAnim } from '@/components/common/LottieAnim'
+import { CommonTable } from '@/components/common/CommonTable'
+import TextField from '@mui/material/TextField'
+import InputAdornment from '@mui/material/InputAdornment'
+import { Plus, Search } from 'lucide-react'
+import { useProjectMember } from '@/hooks/project-configuration/useProjectMember'
+import { Button } from '@/components/common/Button'
+import { AddUserDialog } from '@/components/project-configuration/AddUserDialog'
+import { AuthenticatedGuard } from '@/components/hoc/AuthenticatedGuard'
+import { RoleGuard } from '@/components/hoc/RoleGuard'
+import { ROLE_CODE } from '@/types/applicationRole'
+
+function ProjectMemberPage() {
+  const {
+    loading,
+    users,
+    columns,
+    searchKey,
+    page,
+    totalPage,
+    totalDocs,
+    docsPerPage,
+    setSearchKey,
+    setPage,
+    setDocsPerPage,
+    updateModal,
+    setUpdateModal,
+    fetchUsers
+  } = useProjectMember()
+
+  const filters = (
+    <div className="w-[360px]">
+      <TextField
+        variant="filled"
+        placeholder="Tìm kiếm tài khoản"
+        size="small"
+        fullWidth
+        hiddenLabel
+        InputProps={{
+          startAdornment: (
+            <InputAdornment position="start">
+              <Search />
+            </InputAdornment>
+          ),
+          classes: {
+            underline: ''
+          }
+        }}
+        value={searchKey}
+        onChange={(e) => {
+          setSearchKey(e.target.value)
+        }}
+      />
+    </div>
+  )
+
+  const content = (
+    <div className="w-full h-full p-8">
+      {loading ? (
+        <div className="w-full pt-10 flex flex-col justify-center items-center">
+          <LottieAnim width={256} height={256} />
+          <div className="text-xl -mt-10">Đang tải dữ liệu</div>
+        </div>
+      ) : (
+        <>
+          <div className="flex items-center justify-between mb-6">
+            {filters}
+            <Button className="bg-blue-50" onClick={() => setUpdateModal(true)}>
+              <div className="flex items-center gap-x-2">
+                <Plus size={16} color="#fff" />
+                <span className="text-sm text-gray-0 font-medium">
+                  Thêm mới
+                </span>
+              </div>
+            </Button>
+          </div>
+          <CommonTable
+            data={users}
+            columns={columns}
+            page={page}
+            totalPage={totalPage}
+            totalDocs={totalDocs}
+            docsPerPage={docsPerPage}
+            onPageChange={setPage}
+            onPageSizeChange={setDocsPerPage}
+            enableIndexColumn
+            manualPagination={false}
+            customClassname='!max-h-[calc(100%-48px-24px)] h-max'
+          />
+        </>
+      )}
+    </div>
+  )
+  return (
+    <AuthenticatedGuard>
+      <RoleGuard roleCode={ROLE_CODE.PROJECT_USER}>
+        <MenuLayout>
+          <AddUserDialog
+            show={updateModal}
+            onClose={() => setUpdateModal(false)}
+            onUpdate={async () => fetchUsers()}
+          />
+          <PageContent title={'Nhân sự dự án'}>{content}</PageContent>
+        </MenuLayout>
+      </RoleGuard>
+    </AuthenticatedGuard>
+  )
+}
+
+export default ProjectMemberPage

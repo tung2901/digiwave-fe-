@@ -1,0 +1,44 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "name": "Dữ liệu đơn",
+      "type": "single-form"
+    },
+    {
+      "id": 2,
+      "name": "Dữ liệu dài",
+      "type": "long-form"
+    },
+    {
+      "id": 3,
+      "name": "Danh sách chọn đơn",
+      "type": "single-picklist"
+    },
+    {
+      "id": 4,
+      "name": "Danh sách chọn dài",
+      "type": "long-picklist"
+    },
+    {
+      "id": 5,
+      "name": "Thời gian",
+      "type": "time"
+    },
+    {
+      "id": 6,
+      "name": "Chọn đơn",
+      "type": "single"
+    },
+    {
+      "id": 7,
+      "name": "Chọn nhiều",
+      "type": "multiple"
+    },
+    {
+      "id": 8,
+      "name": "Số",
+      "type": "number"
+    }
+  ]
+}

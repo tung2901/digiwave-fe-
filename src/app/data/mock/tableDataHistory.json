@@ -1,0 +1,92 @@
+{
+  "columns": [
+    "STT",
+    "Mã",
+    "Tên file",
+    "Ngày thực hiện",
+    "Ngày thực hiện",
+    "Địa chỉ gốc"
+  ],
+  "data": [
+    {
+      "STT": 1,
+      "Mã": "UBND1",
+      "Tên file": "001.pdf",
+      "Địa chỉ gốc": "Thư mục 1/ Docs 1",
+      "Ngày thực hiện": "13/02/2019 15:24:50",
+      "Người thực hiện": "Admin"
+    },
+    {
+      "STT": 2,
+      "Mã": "UBND2",
+      "Tên file": "001.pdf",
+      "Địa chỉ gốc": "Thư mục 1/ Docs 1",
+      "Ngày thực hiện": "13/02/2019 15:24:50",
+      "Người thực hiện": "Admin"
+    },
+    {
+      "STT": 3,
+      "Mã": "UBND3",
+      "Tên file": "001.pdf",
+      "Địa chỉ gốc": "Thư mục 1/ Docs 1",
+      "Ngày thực hiện": "13/02/2019 15:24:50",
+      "Người thực hiện": "Admin"
+    },
+    {
+      "STT": 4,
+      "Mã": "UBND4",
+      "Tên file": "001.pdf",
+      "Địa chỉ gốc": "Thư mục 1/ Docs 1",
+      "Ngày thực hiện": "13/02/2019 15:24:50",
+      "Người thực hiện": "Admin"
+    },
+    {
+      "STT": 5,
+      "Mã": "UBND5",
+      "Tên file": "001.pdf",
+      "Địa chỉ gốc": "Thư mục 1/ Docs 1",
+      "Ngày thực hiện": "13/02/2019 15:24:50",
+      "Người thực hiện": "Admin"
+    },
+    {
+      "STT": 6,
+      "Mã": "UBND6",
+      "Tên file": "001.pdf",
+      "Địa chỉ gốc": "Thư mục 1/ Docs 1",
+      "Ngày thực hiện": "13/02/2019 15:24:50",
+      "Người thực hiện": "Admin"
+    },
+    {
+      "STT": 7,
+      "Mã": "UBND7",
+      "Tên file": "001.pdf",
+      "Địa chỉ gốc": "Thư mục 1/ Docs 1",
+      "Ngày thực hiện": "13/02/2019 15:24:50",
+      "Người thực hiện": "Admin"
+    },
+    {
+      "STT": 8,
+      "Mã": "UBND8",
+      "Tên file": "001.pdf",
+      "Địa chỉ gốc": "Thư mục 1/ Docs 1",
+      "Ngày thực hiện": "13/02/2019 15:24:50",
+      "Người thực hiện": "Admin"
+    },
+    {
+      "STT": 9,
+      "Mã": "UBND9",
+      "Tên file": "001.pdf",
+      "Địa chỉ gốc": "Thư mục 1/ Docs 1",
+      "Ngày thực hiện": "13/02/2019 15:24:50",
+      "Người thực hiện": "Admin"
+    },
+    {
+      "STT": 10,
+      "Mã": "UBND10",
+      "Tên file": "001.pdf",
+      "Địa chỉ gốc": "Thư mục 1/ Docs 1",
+      "Ngày thực hiện": "13/02/2019 15:24:50",
+      "Người thực hiện": "Admin"
+    }
+  ]
+}

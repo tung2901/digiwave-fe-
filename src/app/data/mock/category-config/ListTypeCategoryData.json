@@ -1,0 +1,36 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "name": "Thành phố"
+    },
+    {
+      "id": 2,
+      "name": "Chức vụ"
+    },
+    {
+      "id": 3,
+      "name": "Phòng ban"
+    },
+    {
+      "id": 4,
+      "name": "Quyền hạn"
+    },
+    {
+      "id": 5,
+      "name": "Đơn vị"
+    },
+    {
+      "id": 6,
+      "name": "Giới tính"
+    },
+    {
+      "id": 7,
+      "name": "Giới tính"
+    },
+    {
+      "id": 8,
+      "name": "Giới tính"
+    }
+  ]
+}

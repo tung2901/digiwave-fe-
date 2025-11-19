@@ -1,0 +1,37 @@
+{
+  "title": "More",
+  "option": [
+    {
+      "label": "Tạo thư mục",
+      "value": "Tạo thư mục"
+    },
+    {
+      "label": "Tải lên file",
+      "value": "Tải lên file"
+    },
+    {
+      "label": "Đổi tên",
+      "value": "Đổi tên"
+    },
+    {
+      "label": "Di chuyển",
+      "value": "Di chuyển"
+    },
+    {
+      "label": "Chuyển duyệt",
+      "value": "Chuyển duyệt"
+    },
+    {
+      "label": "Huỷ đánh dấu bìa",
+      "value": "Huỷ đánh dấu bìa"
+    },
+    {
+      "label": "Làm mới",
+      "value": "Làm mới"
+    },
+    {
+      "label": "Xoá",
+      "value": "Xoá"
+    }
+  ]
+}
